@@ -26,7 +26,8 @@ node server.js
 ```
 PORT=3000
 MONGO_URI=mongodb://localhost:27017/toa-bank
-JWT_SECRET=any_random_secret_string
+JWT_SECRET=e211c0e49c82c987a2df626be6913129695855c0f62f1aefeba929c5e28fac80616c59d9c34ec303f67acd34225af62383b220d7fa
+0d10473714619a503ed11f
 
 NIBSS_BASE_URL=https://nibssbyphoenix.onrender.com
 NIBSS_API_KEY=06585a12c0c750bab3e9c58cc202ee5c
